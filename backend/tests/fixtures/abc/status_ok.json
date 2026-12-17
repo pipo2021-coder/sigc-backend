@@ -1,0 +1,7 @@
+{"ok": true,
+ "session": {"valid": true, "expiresAt": 1793718448000, "cookies": ["XSRF-TOKEN", "transitabilidad_session", "SERVERID"],
+  "keepAlive": {"lastAt": "2026-11-03T13:44:25.004Z", "lastError": null, "renewals": 12, "enabled": true, "intervalMs": 1200000}},
+ "data": {"fetchedAt": "2026-11-03T13:18:58.342Z", "ageSeconds": 412,
+  "counts": {"eventos": 17, "retenes": 257, "gasolineras": 598, "estados": 7},
+  "lastRefreshAt": "2026-11-03T13:18:58.342Z", "lastError": null},
+ "layers": [{"name": "red-vial", "file": "rvf-2026.geojson", "bytes": 15700601}]}

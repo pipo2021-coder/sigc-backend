@@ -1,0 +1,6 @@
+{"ok": true,
+ "session": {"valid": false, "expiresAt": 1793000000000, "cookies": [], "keepAlive": {"lastAt": null, "lastError": "captcha", "renewals": 0, "enabled": true, "intervalMs": 1200000}},
+ "data": {"fetchedAt": "2026-11-03T09:00:00.000Z", "ageSeconds": 5400,
+  "counts": {"eventos": 17, "retenes": 257, "gasolineras": 598, "estados": 7},
+  "lastRefreshAt": "2026-11-03T09:00:00.000Z", "lastError": "sesion vencida"},
+ "layers": []}

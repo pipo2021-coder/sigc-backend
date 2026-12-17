@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="https://erbol.com.bo"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Erbol</title>
+ <link>https://erbol.com.bo</link>
+ <description></description>
+ <language>es</language>
+<item>
+ <title>blanco</title>
+ <link>https://erbol.com.bo/content/blanco-1</link>
+ <description>&lt;div class=&quot;field field-name-field-publicidad field-type-image field-label-above&quot;&gt;&lt;div class=&quot;field-label&quot;&gt;Publicidad:&amp;nbsp;&lt;/div&gt;&lt;div class=&quot;field-items&quot;&gt;&lt;div class=&quot;field-item even&quot;&gt;&lt;img typeof=&quot;foaf:Image&quot; class=&quot;img-responsive&quot; src=&quot;https://erbol.com.bo/sites/default/files/BLANCO%20DDAD_0.jpg&quot; width=&quot;900&quot; height=&quot;2&quot; alt=&quot;&quot; /&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</description>
+ <pubDate>Thu, 20 May 2021 04:59:35 +0000</pubDate>
+ <dc:creator>gonzalo</dc:creator>
+ <guid isPermaLink="false">10813 at https://erbol.com.bo</guid>
+ <comments>https://erbol.com.bo/content/blanco-1#comments</comments>
+</item>
+<item>
+ <title>¿Con qué fecha estaría de acuerdo para realizar las elecciones?</title>
+ <link>https://erbol.com.bo/content/%C2%BFcon-qu%C3%A9-fecha-estar%C3%ADa-de-acuerdo-para-realizar-las-elecciones</link>
+ <description></description>
+ <pubDate>Fri, 31 Jul 2020 23:23:40 +0000</pubDate>
+ <dc:creator>gonzalo</dc:creator>
+ <guid isPermaLink="false">5726 at https://erbol.com.bo</guid>
+ <comments>https://erbol.com.bo/content/%C2%BFcon-qu%C3%A9-fecha-estar%C3%ADa-de-acuerdo-para-realizar-las-elecciones#comments</comments>
+</item>
+<item>
+ <title>tse</title>
+ <link>https://erbol.com.bo/content/tse</link>
+ <description></description>
+ <pubDate>Sat, 20 Jul 2019 21:44:57 +0000</pubDate>
+ <dc:creator>gonzalo</dc:creator>
+ <guid isPermaLink="false">196 at https://erbol.com.bo</guid>
+ <comments>https://erbol.com.bo/content/tse#comments</comments>
+</item>
+<item>
+ <title>Sumaj Warmi</title>
+ <link>https://erbol.com.bo/content/sumaj-warmi</link>
+ <description>&lt;div class=&quot;field field-name-field-imagen field-type-image field-label-above&quot;&gt;&lt;div class=&quot;field-label&quot;&gt;Imagen:&amp;nbsp;&lt;/div&gt;&lt;div class=&quot;field-items&quot;&gt;&lt;div class=&quot;field-item even&quot;&gt;&lt;img typeof=&quot;foaf:Image&quot; class=&quot;img-responsive&quot; src=&quot;https://erbol.com.bo/sites/default/files/Guia_8.jpg&quot; width=&quot;1020&quot; height=&quot;774&quot; alt=&quot;&quot; /&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;field field-name-field-descripcion field-type-text-long field-label-above&quot;&gt;&lt;div class=&quot;field-label&quot;&gt;Descripcion:&amp;nbsp;&lt;/div&gt;&lt;div class=&quot;field-items&quot;&gt;&lt;div class=&quot;field-item even&quot;&gt;&lt;p&gt;Este trabajo tiene como objetivo central, hacer un balance cualitativo de la participación de las mujeres en la gestión pública a partir de sus experiencias personales y difundir sus logros y dificultades para visibilizar laproblemática del acoso y la violencia políticas y el grado de empoderamiento de las mujeres en el espacio político.&lt;/p&gt;
+&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;field field-name-field-archivo field-type-file field-label-above&quot;&gt;&lt;div class=&quot;field-label&quot;&gt;Archivo:&amp;nbsp;&lt;/div&gt;&lt;div class=&quot;field-items&quot;&gt;&lt;div class=&quot;field-item even&quot;&gt;&lt;span class=&quot;file&quot;&gt;&lt;img class=&quot;file-icon&quot; alt=&quot;Icono PDF&quot; title=&quot;application/pdf&quot; src=&quot;/modules/file/icons/application-pdf.png&quot; /&gt; &lt;a href=&quot;https://erbol.com.bo/sites/default/files/Sumaj%20Warmi.pdf&quot; type=&quot;application/pdf; length=383430&quot;&gt;Sumaj Warmi.pdf&lt;/a&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</description>
+ <pubDate>Thu, 04 Jul 2019 21:41:37 +0000</pubDate>
+ <dc:creator>gonzalo</dc:creator>
+ <guid isPermaLink="false">116 at https://erbol.com.bo</guid>
+ <comments>https://erbol.com.bo/content/sumaj-warmi#comments</comments>
+</item>
+</channel>
+</rss>

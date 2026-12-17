@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "pesos": {
+    "medida_presion": 20,
+    "incumplimiento": 15,
+    "respuesta_estado": 12,
+    "actor": 12,
+    "tipo_demanda": 10,
+    "violencia": 10,
+    "alcance": 8,
+    "alianzas": 8,
+    "duracion": 5
+  },
+  "bandas": {"bajo": 0, "medio": 25, "alto": 50, "critico": 75},
+  "centros": {"bajo": 0.12, "medio": 0.37, "alto": 0.62, "critico": 0.87},
+  "meses_pico": [5, 6, 10, 11],
+  "modificador": {"temporada": 3, "medida_estatal": 2, "maximo": 5}
+}

@@ -1,0 +1,16 @@
+[
+ {"id_registro": 184464, "id_seccion": 1955748, "ruta": "0006", "seccion": "0390",
+  "inicio_seccion": "MONTEAGUDO (SALIDA) ALCANTARILLA", "fin_seccion": "CR. RT. A TAPERILLAS",
+  "descr_sector": "BLOQUEO POR CONFLICTO SOCIAL",
+  "estado": {"id_estado": 5, "codigo_estado": "E", "descripcion_estado": "NO TRANSITABLE POR CONFLICTOS SOCIALES"},
+  "evento": {"id_evento": 3, "descripcion_evento": "BLOQUEO"}, "clima": {"id_clima": 2, "descripcion_clima": "NUBLADO"},
+  "latitud_inicio_seccion": "-19.7946487", "longitud_inicio_seccion": "-63.8746226",
+  "fecha_registro_hora": "2026-11-01 18:08:06"},
+ {"id_registro": 184501, "id_seccion": 1955900, "ruta": "", "seccion": "",
+  "inicio_seccion": "SIN DATO", "fin_seccion": "SIN DATO",
+  "descr_sector": "BLOQUEO FUERA DE LA RED",
+  "estado": {"id_estado": 5, "codigo_estado": "E", "descripcion_estado": "NO TRANSITABLE POR CONFLICTOS SOCIALES"},
+  "evento": {"id_evento": 3, "descripcion_evento": "BLOQUEO"}, "clima": {"id_clima": 1, "descripcion_clima": "DESPEJADO"},
+  "latitud_inicio_seccion": "-14.5", "longitud_inicio_seccion": "-71.0",
+  "fecha_registro_hora": "2026-11-02 07:30:00"}
+]
